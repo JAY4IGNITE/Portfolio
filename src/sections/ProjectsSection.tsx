@@ -462,7 +462,7 @@ const ProjectsSection = () => {
     <>
       <section
         id="projects"
-        className="relative z-10 bg-[#0C0C0C] px-5 sm:px-8 md:px-10 pt-8 sm:pt-12 md:pt-16 pb-20 sm:pb-24 md:pb-28 overflow-hidden"
+        className="bg-[#0C0C0C] section-panel px-5 sm:px-8 md:px-10 py-20 sm:py-24 md:py-28 overflow-hidden"
       >
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">

@@ -189,9 +189,9 @@ const TechStackSection = () => {
   return (
     <section
       id="tech-stack"
-      className="bg-white section-panel px-5 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-28 pb-44 sm:pb-52 md:pb-60 relative z-10 overflow-hidden"
+      className="bg-white section-panel px-5 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-28 pb-28 sm:pb-32 md:pb-36 relative z-10 overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-14">
           <div>
             <p className="font-ui text-xs font-medium text-zinc-500 mb-2">
@@ -218,16 +218,6 @@ const TechStackSection = () => {
           ))}
         </div>
       </div>
-
-      {/* Smooth light-to-dark transition into Projects */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-40 sm:h-52 md:h-60 z-0"
-        style={{
-          background:
-            'linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(236,238,242,0.5) 28%, rgba(160,164,174,0.72) 55%, rgba(36,38,44,0.94) 82%, #0C0C0C 100%)',
-        }}
-      />
     </section>
   );
 };
