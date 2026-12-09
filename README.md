@@ -11,7 +11,6 @@ A modern, high-performance web developer portfolio built with **React 19**, **Ty
 
 - **Multi-Layer 3D Hero Parallax**: Custom scroll-driven depth layers, floating ambient particles, dynamic viewport vignette, and sliced interactive portrait reveal.
 - **Buttery Smooth Momentum Scrolling**: Integrated **Lenis** synchronized with **GSAP ScrollTrigger** and unified animation tickers for 60+ FPS performance.
-- **3D Interactive Gradient Carousel**: WebGL-accelerated interactive certificate showcase with realistic depth distortion, lighting, and preview modal.
 - **Live Coding Statistics**: Real-time integration with LeetCode & CodeChef stats with client-side caching and stale-while-revalidate fallback strategies.
 - **GitHub Activity & Contribution Heatmap**: Live GitHub API statistics, top repositories, and interactive commit calendar visualization.
 - **Responsive & Accessible**: Fully optimized layouts across mobile, tablet, and widescreen viewports with reduced-motion support and touch-device detection.
@@ -40,7 +39,6 @@ Portfolio/
 │   └── codechef.js                # CodeChef statistics proxy handler
 ├── public/                        # Static assets & public files
 │   ├── assets/
-│   │   ├── Certificates/          # Certification images & PDF documents
 │   │   ├── decorative/            # 3D decorative assets
 │   │   ├── Krishna.png            # Main portrait asset
 │   │   └── Resume.pdf             # Printable resume document
@@ -52,7 +50,6 @@ Portfolio/
 │   │   ├── FadeIn.tsx             # Scroll-driven opacity/slide reveal
 │   │   ├── FloatingParallaxElements.tsx # 3D background elements
 │   │   ├── GitHubHeatmap.tsx      # Interactive contribution matrix
-│   │   ├── GradientCarousel.tsx   # 3D interactive WebGL certificate carousel
 │   │   ├── ParticleField.tsx      # Three.js particle constellation canvas
 │   │   ├── Preloader.tsx          # Initial brand entrance preloader
 │   │   ├── ScrollRevealText.tsx   # SplitType scrubbed text reveal
@@ -64,7 +61,6 @@ Portfolio/
 │   │   ├── contact.ts             # EmailJS / Formspree service config
 │   │   └── githubContributionsFallback.json # Cached GitHub fallback data
 │   ├── data/                      # Structured domain data & content
-│   │   ├── certifications.ts      # Professional certification items
 │   │   ├── decorations.ts         # About section floating elements
 │   │   ├── journey.ts             # Timeline milestones & career highlights
 │   │   ├── navigation.ts          # Header navigation links
@@ -75,7 +71,6 @@ Portfolio/
 │   │   └── useScrollReveal.ts     # GSAP ScrollTrigger intersection hook
 │   ├── sections/                  # Page sections
 │   │   ├── AboutSection.tsx       # Bio & quick resume overview
-│   │   ├── CertificationsSection.tsx # 3D carousel credential display
 │   │   ├── CodingStatsSection.tsx # LeetCode & CodeChef metrics
 │   │   ├── ContactSection.tsx     # Interactive message form
 │   │   ├── GitHubActivitySection.tsx # Open-source activity & repos
@@ -87,7 +82,7 @@ Portfolio/
 │   │   └── TechStackSection.tsx   # Interactive skill matrix
 │   ├── types/                     # Shared TypeScript interfaces & types
 │   │   ├── github.ts              # GitHub profile & repository types
-│   │   └── portfolio.ts           # Project, Certification, Journey, Service types
+│   │   └── portfolio.ts           # Project, Journey, Service types
 │   ├── App.tsx                    # Main application orchestration & theme shifts
 │   ├── index.css                  # Tailwind styles, custom typography & CSS variables
 │   └── main.tsx                   # Application bootstrap entry point

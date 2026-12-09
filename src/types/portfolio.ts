@@ -14,27 +14,6 @@ export interface ProjectData {
   images: string[];
 }
 
-export interface CertificationGradient {
-  primary: string;
-  secondary: string;
-  ambient: string;
-  accentGlow: string;
-}
-
-export interface CertificationItem {
-  id: string;
-  title: string;
-  issuer: string;
-  recipient?: string;
-  date: string;
-  category: string;
-  image: string;
-  pdf?: string;
-  verifyUrl?: string;
-  tags: string[];
-  gradient: CertificationGradient;
-}
-
 export interface JourneyTheme {
   border: string;
   text: string;

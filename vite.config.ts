@@ -11,17 +11,6 @@ export default defineConfig({
   },
   plugins: [
     react(),
-    {
-      name: 'case-insensitive-certificates',
-      configureServer(server) {
-        server.middlewares.use((req, _res, next) => {
-          if (req.url && req.url.startsWith('/assets/certificates/')) {
-            req.url = req.url.replace('/assets/certificates/', '/assets/Certificates/');
-          }
-          next();
-        });
-      },
-    },
   ],
   base: '/',
   server: {

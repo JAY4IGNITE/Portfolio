@@ -7,7 +7,6 @@ const sectionIds = [
   'education',
   'tech-stack',
   'projects',
-  'certifications',
   'coding-stats',
   'github-activity',
   'contact',

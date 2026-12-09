@@ -17,6 +17,7 @@ import SlicedParallaxPortrait from '../components/SlicedParallaxPortrait';
 import ParticleField from '../components/ParticleField';
 import FloatingParallaxElements from '../components/FloatingParallaxElements';
 import ParallaxBackgroundText from '../components/ParallaxBackgroundText';
+import HeroStickers from '../components/HeroStickers';
 import {
   motion,
   AnimatePresence,
@@ -109,6 +110,9 @@ const HeroSection = () => {
             background: 'radial-gradient(ellipse 50% 50% at 50% 55%, transparent 0%, rgba(0,0,0,0.9) 100%)',
           }}
         />
+
+        {/* ── Scroll-triggered ReactBits AI Stickers (back layer behind portrait) ── */}
+        <HeroStickers scrollYProgress={scrollYProgress} layer="back" />
 
         {/* ═══════════════════════════════════════════════════════════════════
             LAYER 4: Scalable foreground — heading, portrait, tagline
@@ -232,6 +236,9 @@ const HeroSection = () => {
             )}
           </AnimatePresence>
         </motion.div>
+
+        {/* ── Scroll-triggered ReactBits AI Stickers (interactive front layer) ── */}
+        <HeroStickers scrollYProgress={scrollYProgress} layer="front" />
 
         {/* ── Signature scrub (outside the scaling wrapper so it's full-size) ── */}
         <div className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none drop-shadow-2xl">

@@ -11,6 +11,7 @@ export default {
       },
       fontFamily: {
         kanit: ['Kanit', 'sans-serif'],
+        ui: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
       },
     },
   },

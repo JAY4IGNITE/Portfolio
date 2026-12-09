@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
-import { Home, User, Briefcase, Cpu, FolderGit2, Award, Mail } from 'lucide-react';
+import { Home, User, Briefcase, Cpu, FolderGit2, Mail } from 'lucide-react';
 import Dock, { type DockItemData } from './Dock';
 import useActiveSection from '../hooks/useActiveSection';
 import { getLenis } from '@/utils/lenis';
@@ -76,12 +76,6 @@ export default function TopNavbar() {
         label: 'Projects',
         isActive: activeSection === '#projects',
         onClick: () => handleNavigate('#projects'),
-      },
-      {
-        icon: <Award size={iconSize} strokeWidth={2.2} />,
-        label: 'Certifications',
-        isActive: activeSection === '#certifications',
-        onClick: () => handleNavigate('#certifications'),
       },
       {
         icon: <Mail size={iconSize} strokeWidth={2.2} />,

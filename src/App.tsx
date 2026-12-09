@@ -7,7 +7,6 @@ import { useScroll, useSpring, motion, useTransform } from 'framer-motion';
 
 const TechStackSection = lazy(() => import('./sections/TechStackSection'));
 const ProjectsSection = lazy(() => import('./sections/ProjectsSection'));
-const CertificationsSection = lazy(() => import('./sections/CertificationsSection'));
 
 const CodingStatsSection = lazy(() =>
   import('./sections/CodingStatsSection').then(m => ({ default: m.CodingStatsSection }))
@@ -72,15 +71,14 @@ function App() {
   // Map approximate scroll positions to colors
   const backgroundColor = useTransform(
     scrollYProgress,
-    [0, 0.12, 0.16, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85, 1],
+    [0, 0.14, 0.18, 0.38, 0.48, 0.68, 0.78, 0.88, 1],
     [
       "#0C0C0C", // Hero + Marquee + About
       "#0C0C0C", // About end
       "#FFFFFF", // Services + TechStack
       "#FFFFFF", // TechStack end
-      "#0C0C0C", // Projects
-      "#FFFFFF", // Certifications
-      "#0C0C0C", // Coding Stats
+      "#0C0C0C", // Projects + Coding Stats
+      "#0C0C0C", // Coding Stats end
       "#FFFFFF", // GitHub Activity
       "#0C0C0C", // Contact start
       "#0C0C0C", // Contact end
@@ -122,9 +120,6 @@ function App() {
         </Suspense>
         <Suspense fallback={<SectionSkeleton bg="#0C0C0C" />}>
           <ProjectsSection />
-        </Suspense>
-        <Suspense fallback={<SectionSkeleton bg="#FFFFFF" />}>
-          <CertificationsSection />
         </Suspense>
         <Suspense fallback={<StatsSkeleton />}>
           <CodingStatsSection />
