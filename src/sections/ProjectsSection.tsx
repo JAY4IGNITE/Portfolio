@@ -7,10 +7,9 @@ import {
 } from 'react';
 import {
   motion,
-  useScroll,
-  useTransform,
   useSpring,
   useMotionValue,
+  useTransform,
   AnimatePresence,
   useInView,
 } from 'framer-motion';
@@ -151,7 +150,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
             <img
               src={resolveAssetUrl(project.images[0])}
               alt={project.name}
-              className="w-full h-auto block object-cover max-h-[380px]"
+              className="w-full h-auto block"
             />
           </div>
         )}
@@ -259,14 +258,6 @@ const ShowcaseCard = memo(
     const cardRef = useRef<HTMLElement>(null);
     const isInView = useInView(cardRef, { once: true, margin: '-50px' });
 
-    // Scroll parallax on preview image
-    const { scrollYProgress } = useScroll({
-      target: cardRef,
-      offset: ['start end', 'end start'],
-    });
-    const rawImgY = useTransform(scrollYProgress, [0, 1], [-12, 12]);
-    const imgY = useSpring(rawImgY, { stiffness: 160, damping: 28 });
-
     // Subtle neutral studio light following cursor (no neon AI glow)
     const rawX = useMotionValue(50);
     const rawY = useMotionValue(50);
@@ -322,25 +313,21 @@ const ShowcaseCard = memo(
               : 'relative z-10 flex flex-col flex-1 p-4 sm:p-5 gap-5'
           }
         >
-          {/* Padded Hardware-Style Screenshot Bezel */}
+          {/* Padded Hardware-Style Screenshot Bezel — full uncropped fit */}
           {previewSrc && (
             <div
               className={
                 featured
-                  ? 'lg:col-span-7 lg:order-2 rounded-2xl overflow-hidden border border-white/[0.08] bg-[#090A0D] aspect-[16/10] relative'
-                  : 'rounded-2xl overflow-hidden border border-white/[0.08] bg-[#090A0D] aspect-[16/10] relative'
+                  ? 'lg:col-span-7 lg:order-2 rounded-2xl overflow-hidden border border-white/[0.08] bg-[#090A0D] aspect-[16/9] p-2.5 sm:p-3 flex items-center justify-center relative'
+                  : 'rounded-2xl overflow-hidden border border-white/[0.08] bg-[#090A0D] aspect-[16/9] p-2.5 sm:p-3 flex items-center justify-center relative'
               }
             >
-              <div className="w-full h-full transition-transform duration-700 ease-out group-hover:scale-[1.04]">
-                <motion.img
-                  src={previewSrc}
-                  alt={`${project.name} preview`}
-                  loading="lazy"
-                  style={{ y: imgY, scale: 1.06 }}
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent opacity-60 group-hover:opacity-20 transition-opacity duration-500" />
+              <img
+                src={previewSrc}
+                alt={`${project.name} preview`}
+                loading="lazy"
+                className="max-w-full max-h-full w-auto h-auto object-contain rounded-xl transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+              />
             </div>
           )}
 
