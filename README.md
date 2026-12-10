@@ -1,103 +1,51 @@
-# 🚀 Jaya Sai Krishna Vasamsetti — Developer Portfolio
+# Jaya Sai Krishna Vasamsetti
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-krishna--70gf.onrender.com-blue?style=for-the-badge&logo=render&logoColor=white)](https://krishna-70gf.onrender.com)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-krishna--70gf.onrender.com-0C0C0C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://krishna-70gf.onrender.com)
 [![GitHub](https://img.shields.io/badge/GitHub-JAY4IGNITE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JAY4IGNITE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jay4ignite-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay4ignite/)
 
-A modern, high-performance web developer portfolio built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS**, and interactive 3D WebGL animations via **GSAP**, **Lenis**, **Three.js**, and **OGL**.
-
----
-
-## 🌟 Key Highlights & Features
-
-- **Multi-Layer 3D Hero Parallax**: Custom scroll-driven depth layers, floating ambient particles, dynamic viewport vignette, and sliced interactive portrait reveal.
-- **Buttery Smooth Momentum Scrolling**: Integrated **Lenis** synchronized with **GSAP ScrollTrigger** and unified animation tickers for 60+ FPS performance.
-- **Live Coding Statistics**: Real-time integration with LeetCode & CodeChef stats with client-side caching and stale-while-revalidate fallback strategies.
-- **GitHub Activity & Contribution Heatmap**: Live GitHub API statistics, top repositories, and interactive commit calendar visualization.
-- **Responsive & Accessible**: Fully optimized layouts across mobile, tablet, and widescreen viewports with reduced-motion support and touch-device detection.
-- **Zero-Lint Health**: Clean codebase adhering to React 19 rules and strict TypeScript typing.
+> Engineering high-impact web platforms, real-time AI systems, and scalable digital experiences.
 
 ---
 
-## 🛠️ Technology Stack
+## About Me
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Framework & Core** | [React 19](https://react.dev/), [TypeScript 6](https://www.typescriptlang.org/), [Vite](https://vitejs.dev/) |
-| **Styling & UI** | [Tailwind CSS](https://tailwindcss.com/), [Lucide React](https://lucide.dev/) |
-| **3D & Graphics** | [Three.js](https://threejs.org/), [OGL](https://github.com/oframe/ogl) |
-| **Motion & Scroll** | [GSAP](https://greensock.com/gsap/), [ScrollTrigger](https://greensock.com/scrolltrigger/), [Lenis](https://lenis.darkroom.engineering/), [Framer Motion](https://www.framer.com/motion/) |
-| **Typography** | [Kanit (Google Fonts)](https://fonts.google.com/specimen/Kanit) |
-| **API & Backend** | Vercel Serverless Functions (`/api/codechef.js`) |
+I am a Computer Science undergraduate at **Aditya University** (`8.78 GPA`) and a full-stack developer focused on bridging functional systems engineering with thoughtful, interactive user interface design. From real-time AI platforms to production campus commerce systems, I build clean, reliable software designed around real users.
 
+---
 
-## 📂 Aligned Directory Structure
+## What I Do
 
-```text
-Portfolio/
-├── api/                           # Serverless API routes (Vercel)
-│   └── codechef.js                # CodeChef statistics proxy handler
-├── public/                        # Static assets & public files
-│   ├── assets/
-│   │   ├── decorative/            # 3D decorative assets
-│   │   ├── Krishna.png            # Main portrait asset
-│   │   └── Resume.pdf             # Printable resume document
-│   ├── favicon.svg                # Scalable favicon
-│   └── sitemap.xml                # Search engine indexing
-├── src/
-│   ├── components/                # Reusable UI & WebGL components
-│   │   ├── CustomCursor.tsx       # Custom mouse cursor with trail particles
-│   │   ├── FadeIn.tsx             # Scroll-driven opacity/slide reveal
-│   │   ├── FloatingParallaxElements.tsx # 3D background elements
-│   │   ├── GitHubHeatmap.tsx      # Interactive contribution matrix
-│   │   ├── ParticleField.tsx      # Three.js particle constellation canvas
-│   │   ├── Preloader.tsx          # Initial brand entrance preloader
-│   │   ├── ScrollRevealText.tsx   # SplitType scrubbed text reveal
-│   │   ├── ScrollToTop.tsx        # Scroll-to-top floating action
-│   │   ├── SlicedParallaxPortrait.tsx # Dual-layer slice hover portrait
-│   │   ├── SmoothScrollProvider.tsx # Lenis + GSAP RAF synchronization provider
-│   │   └── WarpText.tsx           # OGL shader liquid text distortion
-│   ├── config/                    # Contact provider configurations & fallbacks
-│   │   ├── contact.ts             # EmailJS / Formspree service config
-│   │   └── githubContributionsFallback.json # Cached GitHub fallback data
-│   ├── data/                      # Structured domain data & content
-│   │   ├── decorations.ts         # About section floating elements
-│   │   ├── journey.ts             # Timeline milestones & career highlights
-│   │   ├── navigation.ts          # Header navigation links
-│   │   ├── projects.ts            # Featured technical projects
-│   │   └── services.ts            # Professional offerings
-│   ├── hooks/                     # Custom React hooks
-│   │   ├── useActiveSection.ts    # Viewport section tracker for navigation
-│   │   └── useScrollReveal.ts     # GSAP ScrollTrigger intersection hook
-│   ├── sections/                  # Page sections
-│   │   ├── AboutSection.tsx       # Bio & quick resume overview
-│   │   ├── CodingStatsSection.tsx # LeetCode & CodeChef metrics
-│   │   ├── ContactSection.tsx     # Interactive message form
-│   │   ├── GitHubActivitySection.tsx # Open-source activity & repos
-│   │   ├── HeroSection.tsx        # Multi-layer parallax introduction
-│   │   ├── JourneySection.tsx     # Interactive career roadmap
-│   │   ├── MarqueeSection.tsx     # Infinite scroll text ribbon
-│   │   ├── ProjectsSection.tsx    # Technical case studies
-│   │   ├── ServicesSection.tsx    # Technical capabilities
-│   │   └── TechStackSection.tsx   # Interactive skill matrix
-│   ├── types/                     # Shared TypeScript interfaces & types
-│   │   ├── github.ts              # GitHub profile & repository types
-│   │   └── portfolio.ts           # Project, Journey, Service types
-│   ├── App.tsx                    # Main application orchestration & theme shifts
-│   ├── index.css                  # Tailwind styles, custom typography & CSS variables
-│   └── main.tsx                   # Application bootstrap entry point
-├── eslint.config.js               # ESLint 9 flat configuration
-├── package.json                   # Dependencies & npm scripts
-├── postcss.config.js              # PostCSS configuration
-├── tailwind.config.js             # Tailwind CSS tokens & theme
-├── tsconfig.app.json              # TypeScript client configuration with @/* alias
-├── tsconfig.json                  # Root TypeScript configuration
-└── vite.config.ts                 # Vite bundler configuration & proxy
-```
+- **Web & Frontend Development** — Crafting responsive, interactive, pixel-accurate interfaces with smooth motion and strong attention to detail.
+- **Backend & API Engineering** — Architecting secure, scalable server-side systems, real-time streaming pipelines, and structured data models.
+- **UI/UX & Interactive Design** — Designing intuitive user journeys and modern layouts with deliberate typography and branding.
 
+---
 
+## Featured Projects
 
-## 👤 Author
+| Project | Overview | Links |
+| :--- | :--- | :--- |
+| **SmartApply** | Unified technical career platform for AI resume tailoring, ATS compatibility scoring, real-time voice mock interviews with sandboxed code execution, and LaTeX/PDF export. | [Live](https://smartapplies.app) · [GitHub](https://github.com/JAY4IGNITE/Smart-Apply) |
+| **MindVault AI** | Privacy-first AI second brain offering reflective dialogue, low-latency streaming responses, and dynamic knowledge graphs under strict data isolation. | [Live](https://mindvault-39809.web.app) · [GitHub](https://github.com/JAY4IGNITE/MindVault) |
+| **Aparnadevi Canteen** | End-to-end campus dining and digital food ordering ecosystem with instant digital tokens, live order status tracking, and staff POS counter billing. | [Live](https://aparnadevicanteen.onrender.com) · [GitHub](https://github.com/JAY4IGNITE/AparnaDeviCanteen) |
 
-**Jaya Sai Krishna Vasamsetti**
-- Portfolio: [https://krishna-70gf.onrender.com](https://krishna-70gf.onrender.com)
-- GitHub: [@JAY4IGNITE](https://github.com/JAY4IGNITE)
+---
+
+## Experience & Highlights
+
+- **Full-Stack Developer Intern — Technical Hub Private Limited** *(2026)*: Built real-time web applications, RESTful services, and production full-stack features.
+- **National Hackathon Recognition** *(2025)*: Awarded **2nd Place out of 160 teams** at **ProjectSpace 8.0** for SmartApply, and led frontend & API integration for CollabX at **Google Hacksprint 2K25**.
+- **Problem Solving & Competitive Coding**: Solved **350+ DSA problems** on [LeetCode](https://leetcode.com/u/krishna_0409/) and achieved a **2-Star rating** on [CodeChef](https://www.codechef.com/users/jay4ignite).
+
+---
+
+## Connect
+
+Open to internships, freelance projects, interesting engineering challenges, and collaboration.
+
+- **Portfolio**: [krishna-70gf.onrender.com](https://krishna-70gf.onrender.com)
+- **GitHub**: [@JAY4IGNITE](https://github.com/JAY4IGNITE)
+- **LinkedIn**: [linkedin.com/in/jay4ignite](https://www.linkedin.com/in/jay4ignite/)
+- **Instagram**: [@krishnaaw_14](https://www.instagram.com/krishnaaw_14/)
+- **Email**: [jayasaikrishnavasamsetti@gmail.com](mailto:jayasaikrishnavasamsetti@gmail.com)
