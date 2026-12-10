@@ -29,7 +29,6 @@ A modern, high-performance web developer portfolio built with **React 19**, **Ty
 | **Typography** | [Kanit (Google Fonts)](https://fonts.google.com/specimen/Kanit) |
 | **API & Backend** | Vercel Serverless Functions (`/api/codechef.js`) |
 
----
 
 ## 📂 Aligned Directory Structure
 
@@ -95,89 +94,7 @@ Portfolio/
 └── vite.config.ts                 # Vite bundler configuration & proxy
 ```
 
----
 
-## ⚡ Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) (version 18+ recommended)
-- [npm](https://www.npmjs.com/) or [pnpm](https://pnpm.io/)
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/JAY4IGNITE/Portfolio.git
-   cd Portfolio
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Setup environment variables:
-   ```bash
-   cp .env.example .env
-   ```
-   *(Optionally update your GitHub, LeetCode, CodeChef, and EmailJS details in `.env`)*
-
-4. Start the local development server:
-   ```bash
-   npm run dev
-   ```
-
-5. Open [http://localhost:5173](http://localhost:5173) in your browser.
-
----
-
-## 📜 Available Scripts
-
-| Command | Description |
-| :--- | :--- |
-| `npm run dev` | Starts Vite local development server with HMR |
-| `npm run build` | Compiles TypeScript types (`tsc -b`) and bundles production assets with Vite |
-| `npm run lint` | Runs project-wide ESLint checks with zero tolerance for errors |
-| `npm run preview` | Runs a local server previewing the production build bundle |
-
----
-
-## 🔒 Environment Configuration
-
-The following environment variables can be configured in your `.env` file:
-
-```env
-# Personal Details
-VITE_PERSONAL_EMAIL=jayasaikrishnavasamsetti@gmail.com
-VITE_PERSONAL_PHONE=+91 9030649777
-
-# Coding Profiles
-VITE_LEETCODE_USERNAME=krishna_0409
-VITE_CODECHEF_USERNAME=jay4ignite
-
-# Contact Form Provider ('emailjs' | 'formspree')
-VITE_CONTACT_PROVIDER=emailjs
-
-# EmailJS Configuration
-VITE_EMAILJS_SERVICE_ID=your_service_id
-VITE_EMAILJS_TEMPLATE_ID=your_template_id
-VITE_EMAILJS_PUBLIC_KEY=your_public_key
-```
-
----
-
-## 🌐 Production Build & Deployment
-
-To generate an optimized production bundle:
-
-```bash
-npm run build
-```
-
-The output bundle is generated inside the `dist/` directory, ready to be hosted on **Vercel**, **Netlify**, **GitHub Pages**, or **Cloudflare Pages**.
-
----
 
 ## 👤 Author
 
