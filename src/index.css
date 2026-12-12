@@ -268,3 +268,147 @@ body,
 .marquee-row:hover > div {
   animation-play-state: paused !important;
 }
+
+/* ── Gradient Pill CTA Button (static position, sheen sweep) ── */
+@keyframes pill-sheen-sweep {
+  0% {
+    transform: translateX(-150%) skewX(-22deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(280%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes pill-sheen-ambient {
+  0% {
+    transform: translateX(-150%) skewX(-22deg);
+    opacity: 0;
+  }
+  4% {
+    opacity: 1;
+  }
+  22% {
+    transform: translateX(280%) skewX(-22deg);
+    opacity: 1;
+  }
+  24%,
+  100% {
+    transform: translateX(280%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+.gradient-pill-btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(135deg, #17171B 0%, #101014 48%, #1C1320 82%, #131317 100%);
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.75),
+    0 0 16px rgba(182, 0, 168, 0.1),
+    inset 0 1px 0 rgba(215, 226, 234, 0.14),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.8);
+  transition:
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.3s ease;
+}
+
+.gradient-pill-btn:hover:not(:disabled) {
+  box-shadow:
+    0 8px 26px rgba(0, 0, 0, 0.85),
+    0 0 24px rgba(182, 0, 168, 0.28),
+    inset 0 1px 0 rgba(215, 226, 234, 0.24),
+    inset 0 -2px 6px rgba(0, 0, 0, 0.8);
+  filter: brightness(1.1);
+}
+
+.gradient-pill-btn:active:not(:disabled) {
+  filter: brightness(0.95);
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.85),
+    0 0 14px rgba(182, 0, 168, 0.22),
+    inset 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.gradient-pill-btn .pill-hover-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    radial-gradient(
+      90% 130% at 50% 100%,
+      rgba(182, 0, 168, 0.22) 0%,
+      rgba(118, 33, 176, 0.1) 50%,
+      transparent 100%
+    ),
+    radial-gradient(
+      70% 100% at 50% 0%,
+      rgba(215, 226, 234, 0.08) 0%,
+      transparent 75%
+    );
+  transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gradient-pill-btn:hover:not(:disabled) .pill-hover-glow {
+  opacity: 1;
+}
+
+.gradient-pill-btn .pill-sheen-ambient {
+  position: absolute;
+  top: -25%;
+  bottom: -25%;
+  left: 0;
+  width: 55%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(215, 226, 234, 0.04) 22%,
+    rgba(215, 226, 234, 0.14) 50%,
+    rgba(215, 226, 234, 0.04) 78%,
+    transparent 100%
+  );
+  animation: pill-sheen-ambient 5.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.gradient-pill-btn:hover .pill-sheen-ambient,
+.gradient-pill-btn:disabled .pill-sheen-ambient {
+  opacity: 0;
+  animation: none;
+}
+
+.gradient-pill-btn .pill-sheen-hover {
+  position: absolute;
+  top: -25%;
+  bottom: -25%;
+  left: 0;
+  width: 55%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-150%) skewX(-22deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(215, 226, 234, 0.06) 20%,
+    rgba(255, 255, 255, 0.26) 50%,
+    rgba(215, 226, 234, 0.06) 80%,
+    transparent 100%
+  );
+  will-change: transform, opacity;
+}
+
+.gradient-pill-btn:hover:not(:disabled) .pill-sheen-hover {
+  animation: pill-sheen-sweep 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

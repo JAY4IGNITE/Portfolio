@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import FadeIn from '../components/FadeIn';
+import GradientPillButton from '../components/GradientPillButton';
 import { motion } from 'framer-motion';
 import { Mail, Phone, Send } from 'lucide-react';
 import { CONTACT_CONFIG } from '../config/contact';
@@ -394,16 +395,10 @@ const ContactSection = () => {
                 </motion.span>
               </div>
 
-              <button
+              <GradientPillButton
                 type="submit"
                 disabled={status === 'sending'}
-                className="w-full rounded-full font-medium uppercase tracking-widest text-white py-4 mt-2 flex items-center justify-center gap-2 cursor-pointer transition-all duration-300 hover:scale-[1.02] disabled:opacity-70 disabled:cursor-not-allowed"
-                style={{
-                  background: 'linear-gradient(123deg, #18011F 7%, #B600A8 37%, #7621B0 72%, #BE4C00 100%)',
-                  boxShadow: '0px 4px 4px rgba(181, 1, 167, 0.25), 4px 4px 12px #7721B1 inset',
-                  outline: '2px solid white',
-                  outlineOffset: '-3px',
-                }}
+                className="w-full py-4 mt-2"
               >
                 {status === 'sending' ? (
                   <>
@@ -418,10 +413,10 @@ const ContactSection = () => {
                 ) : (
                   <>
                     <span>Submit</span>
-                    <Send className="w-4 h-4" />
+                    <Send className="w-4 h-4 transition-transform duration-300 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </>
                 )}
-              </button>
+              </GradientPillButton>
 
               {status === 'success' && (
                 <p className="text-emerald-400 text-sm text-center font-light uppercase tracking-wider">
