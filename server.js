@@ -11,10 +11,16 @@ const port = process.env.PORT || 3000;
 const USERNAME_PATTERN = /^[a-zA-Z0-9_]{3,30}$/;
 const SOURCE_API_URL = 'https://codeindex.vercel.app/api/codechef';
 
-// Health / keep-alive endpoint — ping this every 5 min with an uptime monitor
+// Health / keep-alive endpoints — ping every 5 min with an uptime monitor
 // (e.g. UptimeRobot, BetterStack) to prevent Render free-tier cold starts.
-app.get('/health', (_req, res) => {
-  res.status(200).json({ status: 'ok', uptime: process.uptime() });
+// Express handles both GET and HEAD (UptimeRobot's default HTTP check) on app.get.
+app.get(['/health', '/keep-alive'], (_req, res) => {
+  res.set('Cache-Control', 'no-store');
+  res.status(200).json({
+    status: 'ok',
+    uptime: Math.floor(process.uptime()),
+    timestamp: new Date().toISOString(),
+  });
 });
 
 // API route

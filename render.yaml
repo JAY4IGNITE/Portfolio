@@ -5,6 +5,7 @@ services:
     # It is crucial to build the Vite app before starting the Express server
     buildCommand: npm install && npm run build
     startCommand: npm start
+    healthCheckPath: /health
     envVars:
       - key: NODE_VERSION
         value: 20
